@@ -4,20 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta property="og:type" content="website">
-<meta property="og:title" content="叢林屋｜森林裡的私人招待所">
-<meta property="og:description" content="私廚餐敘、品茶小酌、過夜住宿、活動包場。整面落地窗外就是森林。">
+<meta property="og:title" content="山隱會所｜森林裡的私人會所">
+<meta property="og:description" content="一次只接待一組的私人會所。商務宴請、私廚餐敘、整棟過夜，整面落地窗外就是森林。">
 <meta property="og:image" content="https://peiyunchiu.github.io/junglehouse/img/hero.jpg">
 <meta property="og:url" content="https://peiyunchiu.github.io/junglehouse/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%232E4A3B'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23ECEEE7' font-family='serif'%3E叢%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%232E4A3B'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23ECEEE7' font-family='serif'%3E山%3C/text%3E%3C/svg%3E">
 <style>
 :root { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
 body { margin: 0; }
 [hidden] { display: none !important; }
 </style>
-<title>叢林屋</title>
+<title>山隱會所</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="叢林屋｜藏在森林裡的私人招待所。私廚餐敘、品茶小酌、過夜住宿、活動包場。">
+<meta name="description" content="山隱會所｜藏在森林裡的私人會所，一次只接待一組。商務宴請、私廚餐敘、品茶小酌、整棟過夜。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@300;500;700&family=Noto+Sans+TC:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -99,7 +99,7 @@ p { margin: 0; max-width: 34em; }
 .hero-body { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; }
 .hero-title {
   writing-mode: vertical-rl; font-family: var(--display); font-weight: 300;
-  font-size: clamp(64px, 11vw, 132px); letter-spacing: .28em; line-height: 1; margin: 0;
+  font-size: clamp(56px, 8vw, 104px); letter-spacing: .24em; line-height: 1; margin: 0;
   text-shadow: 0 2px 30px rgba(0,0,0,.35);
 }
 .hero-copy { max-width: 26em; }
@@ -128,7 +128,8 @@ section { padding-block: clamp(64px, 9vw, 120px); }
 /* ---------- services ---------- */
 .services-head { display: flex; justify-content: space-between; align-items: end; gap: 24px; flex-wrap: wrap; margin-bottom: 44px; }
 .svc-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
-.svc { display: grid; grid-template-rows: auto auto 1fr; gap: 14px; min-width: 0; }
+.svc { display: grid; grid-template-rows: auto auto 1fr auto; gap: 14px; min-width: 0; }
+.svc .price { font-family: var(--mono); font-size: 13px; letter-spacing: .06em; color: var(--ink); font-variant-numeric: tabular-nums; padding-top: 10px; border-top: 1px solid var(--line); }
 .svc img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
 .svc .num { font-family: var(--mono); font-size: 12px; color: var(--wood); letter-spacing: .15em; }
 .svc h3 { display: flex; gap: 12px; align-items: baseline; }
@@ -182,6 +183,13 @@ section { padding-block: clamp(64px, 9vw, 120px); }
 .visit-fig figcaption { font-size: 13px; color: var(--muted); margin-top: 10px; }
 .ask { margin-top: 28px; padding: 22px 24px; background: var(--paper-2); }
 .ask ul { margin: 10px 0 0; padding-left: 1.2em; }
+.amount { font-family: var(--display); font-size: 24px; letter-spacing: .04em; font-variant-numeric: tabular-nums; }
+.amount small { font-family: var(--body); font-size: 14px; color: var(--muted); letter-spacing: .04em; margin-left: 6px; }
+.steps { list-style: none; counter-reset: step; padding: 0; margin: 28px 0 0; }
+.steps li { counter-increment: step; display: grid; grid-template-columns: 44px 1fr; gap: 12px; padding-block: 16px; border-top: 1px solid var(--line); }
+.steps li::before { content: counter(step, decimal-leading-zero); font-family: var(--mono); font-size: 13px; color: var(--wood); padding-top: 4px; }
+.steps strong { display: block; font-weight: 500; }
+.steps span { color: var(--muted); font-size: 15px; }
 
 footer { border-top: 1px solid var(--line); padding-block: 36px 48px; font-size: 13px; color: var(--muted); }
 footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
@@ -219,25 +227,25 @@ dialog.lb button { background: none; border: 1px solid rgba(227,230,222,.5); col
 </style>
 
 <header class="hero" id="top">
-  <img src="img/hero.jpg" alt="叢林屋客廳，整排落地窗外是森林" fetchpriority="high">
+  <img src="img/hero.jpg" alt="山隱會所客廳，整排落地窗外是森林" fetchpriority="high">
   <div class="wrap hero-inner">
     <nav class="topnav" aria-label="主要選單">
-      <a class="brand" href="#top">叢林屋</a>
+      <a class="brand" href="#top">山隱會所</a>
       <ul>
         <li><a href="#about">關於</a></li>
         <li><a href="#services">服務</a></li>
         <li><a href="#spaces">空間</a></li>
-        <li><a href="#visit">交通</a></li>
-        <li><a href="#contact">預約洽詢</a></li>
+        <li><a href="#pricing">價格</a></li>
+        <li><a href="#contact">預約</a></li>
       </ul>
     </nav>
     <div class="hero-body">
       <div class="hero-copy">
         <p class="lead">在森林裡，<br>招待重要的人。</p>
-        <p class="tags">私人招待所 · 私廚餐敘 · 品茶小酌 · 過夜住宿 · 活動包場</p>
+        <p class="tags">私人會所 · 商務宴請 · 一次只接待一組</p>
         <a class="btn" href="#contact">預約洽詢 →</a>
       </div>
-      <h1 class="hero-title">叢林屋</h1>
+      <h1 class="hero-title">山隱會所</h1>
     </div>
   </div>
 </header>
@@ -246,19 +254,19 @@ dialog.lb button { background: none; border: 1px solid rgba(227,230,222,.5); col
   <section id="about">
     <div class="wrap about">
       <div class="about-text">
-        <p class="eyebrow">About</p>
-        <h2>藏在林子裡的<br>一座大客廳</h2>
-        <p>叢林屋是一間私人招待所。整面落地窗外就是森林，屋裡只招待預約的客人。可以來吃一頓飯、喝杯茶聊到深夜，也可以住下來，隔天在山霧裡醒來。</p>
-        <p class="muted">餐點、飲品、住宿和場地佈置，都依每一組客人的聚會來安排。宴請貴客、家族聚餐、朋友小聚、公司包場都可以先來聊聊。</p>
+        <p class="eyebrow">關於</p>
+        <h2>隱在山林裡的<br>一座大客廳</h2>
+        <p>山隱會所一次只接待一組客人。整面落地窗外就是森林，整棟屋子都是你們的，談事情不用顧慮隔壁桌，也不會有別的客人走過。</p>
+        <p class="muted">最適合商務宴請：在長桌吃一頓私廚料理，飯後移到露台喝茶喝酒，聊到深夜也沒關係。想住下來，也有兩間套房。</p>
         <dl class="facts">
+          <div><dt>每次接待</dt><dd>1 組</dd></div>
+          <div><dt>最多</dt><dd>6 位</dd></div>
           <div><dt>套房</dt><dd>2 間</dd></div>
-          <div><dt>雙人床</dt><dd>3 張</dd></div>
-          <div><dt>露天平台</dt><dd>烤肉・沙發</dd></div>
         </dl>
       </div>
       <div class="about-figs">
         <img class="tall" src="img/stairs-fog.jpg" alt="懸空樓梯外的晨霧與山林" loading="lazy">
-        <img class="wide" src="img/house-trees.jpg" alt="從樹林間看叢林屋的外觀" loading="lazy">
+        <img class="wide" src="img/house-trees.jpg" alt="從樹林間看山隱會所的外觀" loading="lazy">
       </div>
     </div>
   </section>
@@ -269,31 +277,35 @@ dialog.lb button { background: none; border: 1px solid rgba(227,230,222,.5); col
     <div class="wrap">
       <div class="services-head">
         <div>
-          <p class="eyebrow">Services</p>
-          <h2>來這裡，可以做的事</h2>
+          <p class="eyebrow">服務</p>
+          <h2>一場宴請，<br>從餐桌到隔天早晨</h2>
         </div>
-        <p class="muted">四種服務可以單選，也可以組合。<br>例如晚餐加住宿，或白天包場、晚上在露台喝一杯。</p>
+        <p class="muted">吃一頓飯就走，或聊到深夜乾脆住下來，都可以。</p>
       </div>
       <div class="svc-grid">
         <article class="svc">
           <img src="img/chef.jpg" alt="廚師在屋內現場料理" loading="lazy">
           <h3><span class="num">01</span>私廚餐敘</h3>
-          <p>配合的廚師到現場料理，在長桌或中島吧台邊用餐。適合宴請、家宴和慶生。</p>
+          <p>廚師到現場料理，菜一道一道從吧台端上長桌。宴請客戶、招待合作夥伴都體面。</p>
+          <p class="price">每位 NT$2,000</p>
         </article>
         <article class="svc">
           <img src="img/night-candle.jpg" alt="夜裡桌上的燭光與酒杯" loading="lazy">
           <h3><span class="num">02</span>品茶小酌</h3>
-          <p>白天在露台喝茶看山，晚上點起燭光喝一杯，慢慢聊。</p>
+          <p>白天在露台喝茶看山，晚上點起燭光喝一杯。正事談完，關係在這時候才真的拉近。</p>
+          <p class="price">依需求報價</p>
         </article>
         <article class="svc">
           <img src="img/suite-view.jpg" alt="套房床鋪正對窗外森林" loading="lazy">
-          <h3><span class="num">03</span>過夜住宿</h3>
-          <p>兩間套房、三張雙人床，都有獨立衛浴。醒來第一眼就是窗外的樹。</p>
+          <h3><span class="num">03</span>整棟過夜</h3>
+          <p>兩間套房、三張雙人床，都有獨立衛浴。客人不用趕夜路下山，醒來第一眼就是窗外的樹。</p>
+          <p class="price">每晚 NT$35,000</p>
         </article>
         <article class="svc">
           <img src="img/screen-dining.jpg" alt="餐廳的大型 LED 螢幕與長桌" loading="lazy">
-          <h3><span class="num">04</span>活動包場</h3>
-          <p>整棟包下來辦聚會、私人派對或小型發表。客廳有大型 LED 螢幕，簡報、播影片都方便。</p>
+          <h3><span class="num">04</span>會議包場</h3>
+          <p>整棟包下來開會、談合作。客廳有大型 LED 螢幕，簡報、播影片都方便，沒有外人打擾。</p>
+          <p class="price">依需求報價</p>
         </article>
       </div>
     </div>
@@ -301,8 +313,8 @@ dialog.lb button { background: none; border: 1px solid rgba(227,230,222,.5); col
 
   <section id="spaces" class="spaces">
     <div class="wrap">
-      <p class="eyebrow">Spaces</p>
-      <h2>空間</h2>
+      <p class="eyebrow">空間</p>
+      <h2>整棟都是你們的</h2>
 
       <div class="space" style="margin-top:28px">
         <div class="space-text">
@@ -320,7 +332,7 @@ dialog.lb button { background: none; border: 1px solid rgba(227,230,222,.5); col
         <div class="space-text">
           <h3>餐廳與吧台</h3>
           <p class="count">長桌・中島吧台</p>
-          <p class="muted">大理石中島吧台和木頭長桌，窗外都是綠。一群人吃飯、廚師在旁邊料理都不擁擠。</p>
+          <p class="muted">廚師在大理石吧台料理，大家在木頭長桌邊等菜、聊天，窗外都是綠。</p>
         </div>
         <div class="mosaic mp">
           <button type="button" class="r-wide" data-cap="中島吧台"><img src="img/bar.jpg" alt="大理石中島吧台與高腳椅" loading="lazy"></button>
@@ -344,7 +356,7 @@ dialog.lb button { background: none; border: 1px solid rgba(227,230,222,.5); col
         <div class="space-text">
           <h3>浴室</h3>
           <p class="count">雙人浴缸・單人浴缸</p>
-          <p class="muted">玻璃牆的浴室，泡澡時看出去就是山和樹。</p>
+          <p class="muted">三面都是玻璃。泡在浴缸裡，抬頭是樹，遠一點是山。</p>
         </div>
         <div class="mosaic m3">
           <button type="button" class="r-wide" data-cap="浴缸與森林"><img src="img/bath-square.jpg" alt="方形浴缸面對森林" loading="lazy"></button>
@@ -369,9 +381,9 @@ dialog.lb button { background: none; border: 1px solid rgba(227,230,222,.5); col
 
   <section id="day">
     <div class="wrap">
-      <p class="eyebrow">A Day Here</p>
+      <p class="eyebrow">一天</p>
       <h2>森林裡的一天</h2>
-      <p class="muted" style="margin-top:14px">以下都是在叢林屋實際拍到的，時間照手機紀錄。</p>
+      <p class="muted" style="margin-top:14px">這些都在山隱會所拍的，時間是按下快門的那一刻。</p>
       <div class="day-grid">
         <figure class="day">
           <div class="frame"><img src="img/house-mountain.jpg" alt="上午的山景與屋頂" loading="lazy"></div>
@@ -397,7 +409,7 @@ dialog.lb button { background: none; border: 1px solid rgba(227,230,222,.5); col
     <div class="band">
       <img src="img/guests-dinner.jpg" alt="客人在露台上用餐聊天" loading="lazy">
       <div class="cap"><div class="wrap">
-        <p class="eyebrow" style="color:#E2C29B">Moments</p>
+        <p class="eyebrow" style="color:#E2C29B">賓客</p>
         <h2>在這裡發生過的事</h2>
       </div></div>
     </div>
@@ -413,7 +425,7 @@ dialog.lb button { background: none; border: 1px solid rgba(227,230,222,.5); col
   <section id="visit">
     <div class="wrap visit">
       <div style="min-width:0">
-        <p class="eyebrow">Getting Here</p>
+        <p class="eyebrow">交通</p>
         <h2>地點與交通</h2>
         <dl class="info">
           <div><dt>地址</dt><dd><span class="todo">待補：預約確認後提供詳細地址，或寫到鄉鎮</span></dd></div>
@@ -423,18 +435,41 @@ dialog.lb button { background: none; border: 1px solid rgba(227,230,222,.5); col
         </dl>
       </div>
       <figure class="visit-fig" style="margin:0">
-        <img src="img/house-roof.jpg" alt="叢林屋位在山林之間" loading="lazy">
-        <figcaption>叢林屋的屋頂，藏在一整片樹林裡。</figcaption>
+        <img src="img/house-roof.jpg" alt="山隱會所位在山林之間" loading="lazy">
+        <figcaption>山隱會所的屋頂，藏在一整片樹林裡。</figcaption>
       </figure>
+    </div>
+  </section>
+
+  <section id="pricing" style="padding-top:0">
+    <div class="wrap visit">
+      <div style="min-width:0">
+        <p class="eyebrow">價格</p>
+        <h2>費用參考</h2>
+        <dl class="info">
+          <div><dt>整棟過夜</dt><dd><span class="amount">NT$35,000<small>／晚，最多 6 位</small></span></dd></div>
+          <div><dt>私廚餐敘</dt><dd><span class="amount">NT$2,000<small>／位</small></span></dd></div>
+          <div><dt>其他</dt><dd>品茶小酌、會議包場依需求報價</dd></div>
+        </dl>
+      </div>
+      <div style="min-width:0">
+        <p class="eyebrow">流程</p>
+        <h2>怎麼預約</h2>
+        <ol class="steps">
+          <li><div><strong>傳訊息給我們</strong><span>告訴我們日期、人數、想安排的服務。</span></div></li>
+          <li><div><strong>確認檔期與報價</strong><span>我們一次只接一組，會先確認那天還空著，再回覆安排和費用。</span></div></li>
+          <li><div><strong>完成預約</strong><span>確認後就幫你保留整棟，當天在會所等你們。</span></div></li>
+        </ol>
+      </div>
     </div>
   </section>
 
   <section id="contact" style="padding-top:0">
     <div class="wrap visit">
       <div style="min-width:0">
-        <p class="eyebrow">Reservations</p>
+        <p class="eyebrow">預約</p>
         <h2>預約洽詢</h2>
-        <p class="muted" style="margin-top:14px">叢林屋採預約制。歡迎先傳訊息，我們會依你的需求回覆安排與報價。</p>
+        <p class="muted" style="margin-top:14px">山隱會所採預約制，一次只接待一組。歡迎先傳訊息，我們會依你的需求回覆安排與報價。</p>
         <dl class="info">
           <div><dt>LINE</dt><dd><span class="todo">待補：LINE 官方帳號 ID 或 QR Code</span></dd></div>
           <div><dt>電話</dt><dd><span class="todo">待補</span></dd></div>
@@ -446,8 +481,8 @@ dialog.lb button { background: none; border: 1px solid rgba(227,230,222,.5); col
         <ul>
           <li>日期，以及大概幾點到、幾點離開</li>
           <li>人數</li>
-          <li>想安排的服務：私廚餐敘、品茶小酌、過夜住宿、活動包場</li>
-          <li>聚會的目的，例如宴客、慶生、家族聚會</li>
+          <li>想安排的服務：私廚餐敘、品茶小酌、整棟過夜、會議包場</li>
+          <li>這次宴請的對象，例如客戶、合作夥伴、公司主管</li>
         </ul>
       </div>
     </div>
@@ -456,8 +491,8 @@ dialog.lb button { background: none; border: 1px solid rgba(227,230,222,.5); col
 
 <footer>
   <div class="wrap">
-    <span><span class="brand">叢林屋</span>　私人招待所</span>
-    <span>© 2026 叢林屋</span>
+    <span><span class="brand">山隱會所</span>　私人會所</span>
+    <span>© 2026 山隱會所</span>
   </div>
 </footer>
 

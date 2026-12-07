@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta property="og:type" content="website">
+<meta property="og:title" content="山隱會所｜森林裡的私人會所">
+<meta property="og:description" content="一次只接待一組的私人會所。商務宴請、私廚餐敘、整棟過夜，整面落地窗外就是森林。">
+<meta property="og:image" content="https://peiyunchiu.github.io/junglehouse/img/hero.jpg">
+<meta property="og:url" content="https://peiyunchiu.github.io/junglehouse/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%232E4A3B'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23ECEEE7' font-family='serif'%3E山%3C/text%3E%3C/svg%3E">
+<style>
+:root { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+body { margin: 0; }
+[hidden] { display: none !important; }
+</style>
+<title>山隱會所</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="山隱會所｜藏在森林裡的私人會所，一次只接待一組。商務宴請、私廚餐敘、品茶小酌、整棟過夜。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@300;500;700&family=Noto+Sans+TC:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: full-bleed photo bands alternate with narrow text columns; thin wood-slat strips (the ceiling) divide sections. */
+:root {
+  --paper: #ECEEE7;
+  --paper-2: #E1E5DC;
+  --ink: #1B231F;
+  --muted: #59625B;
+  --wood: #8A5C33;
+  --moss: #2E4A3B;
+  --line: rgba(27, 35, 31, .14);
+  --todo-bg: rgba(138, 92, 51, .12);
+  --shade: rgba(10, 14, 12, .55);
+  --display: "Noto Serif TC", "Songti TC", "PMingLiU", serif;
+  --body: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #101412; --paper-2: #171C19; --ink: #E3E6DE; --muted: #9AA39C;
+    --wood: #C9955F; --moss: #93B79F; --line: rgba(227, 230, 222, .14);
+    --todo-bg: rgba(201, 149, 95, .14); --shade: rgba(0, 0, 0, .6); color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #101412; --paper-2: #171C19; --ink: #E3E6DE; --muted: #9AA39C;
+  --wood: #C9955F; --moss: #93B79F; --line: rgba(227, 230, 222, .14);
+  --todo-bg: rgba(201, 149, 95, .14); --shade: rgba(0, 0, 0, .6); color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  background: var(--paper); color: var(--ink);
+  font-family: var(--body); font-size: 16px; line-height: 1.85; letter-spacing: .02em;
+}
+img, video { display: block; max-width: 100%; }
+a { color: inherit; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--wood); outline-offset: 3px; }
+
+.wrap {
+  max-width: 1180px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.eyebrow {
+  font-family: var(--mono); font-size: 12px; letter-spacing: .22em; text-transform: uppercase;
+  color: var(--wood); margin: 0 0 14px;
+}
+h1, h2, h3 { font-family: var(--display); font-weight: 500; text-wrap: balance; margin: 0; }
+h2 { font-size: clamp(28px, 4.2vw, 44px); line-height: 1.35; letter-spacing: .06em; }
+h3 { font-size: 22px; letter-spacing: .08em; }
+p { margin: 0; max-width: 34em; }
+.muted { color: var(--muted); }
+
+/* wood slat divider, echoing the ceiling */
+.slats {
+  height: 44px; margin: 0;
+  background: repeating-linear-gradient(90deg, var(--wood) 0 2px, transparent 2px 10px);
+  opacity: .28;
+}
+
+/* ---------- hero ---------- */
+.hero { position: relative; height: clamp(520px, 82vh, 860px); overflow: hidden; color: #F1F2EC; background: #1d2520; }
+.hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.hero::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(8,12,10,.45) 0%, rgba(8,12,10,0) 30%, rgba(8,12,10,0) 50%, rgba(8,12,10,.7) 100%);
+}
+.hero-inner { position: relative; z-index: 1; height: 100%; display: flex; flex-direction: column; justify-content: space-between; padding-block: 22px 40px; }
+.topnav { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+.brand { font-family: var(--display); font-size: 18px; letter-spacing: .3em; text-decoration: none; }
+.topnav ul { list-style: none; display: flex; gap: 22px; margin: 0; padding: 0; font-size: 14px; letter-spacing: .12em; flex-wrap: wrap; }
+.topnav a { text-decoration: none; opacity: .9; }
+.topnav a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 6px; }
+.hero-body { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; }
+.hero-title {
+  writing-mode: vertical-rl; font-family: var(--display); font-weight: 300;
+  font-size: clamp(56px, 8vw, 104px); letter-spacing: .24em; line-height: 1; margin: 0;
+  text-shadow: 0 2px 30px rgba(0,0,0,.35);
+}
+.hero-copy { max-width: 26em; }
+.hero-copy .lead { font-family: var(--display); font-size: clamp(22px, 3vw, 30px); letter-spacing: .1em; line-height: 1.6; margin-bottom: 14px; }
+.hero-copy .tags { font-family: var(--mono); font-size: 12px; letter-spacing: .2em; opacity: .85; margin-bottom: 22px; }
+.btn {
+  display: inline-flex; align-items: center; gap: 10px; padding: 12px 22px;
+  border: 1px solid currentColor; text-decoration: none; letter-spacing: .18em; font-size: 14px;
+  transition: background .25s, color .25s;
+}
+.hero .btn:hover { background: #F1F2EC; color: #1B231F; }
+
+/* ---------- about ---------- */
+section { padding-block: clamp(64px, 9vw, 120px); }
+.about { display: grid; grid-template-columns: 1.05fr .95fr; gap: clamp(32px, 6vw, 80px); align-items: center; }
+.about-text { display: grid; gap: 22px; min-width: 0; }
+.about-figs { display: grid; grid-template-columns: 1fr 1.2fr; gap: 14px; align-items: end; }
+.about-figs img { width: 100%; object-fit: cover; }
+.about-figs .tall { aspect-ratio: 9 / 15; }
+.about-figs .wide { aspect-ratio: 4 / 5; }
+.facts { display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: 8px 36px; margin-top: 8px; padding-top: 22px; border-top: 1px solid var(--line); }
+.facts dt { font-family: var(--mono); font-size: 11px; letter-spacing: .2em; color: var(--muted); }
+.facts dd { margin: 0; font-family: var(--display); font-size: 20px; letter-spacing: .08em; }
+.facts div { display: grid; gap: 2px; }
+
+/* ---------- services ---------- */
+.services-head { display: flex; justify-content: space-between; align-items: end; gap: 24px; flex-wrap: wrap; margin-bottom: 44px; }
+.svc-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.svc { display: grid; grid-template-rows: auto auto 1fr auto; gap: 14px; min-width: 0; }
+.svc .price { font-family: var(--mono); font-size: 13px; letter-spacing: .06em; color: var(--ink); font-variant-numeric: tabular-nums; padding-top: 10px; border-top: 1px solid var(--line); }
+.svc img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
+.svc .num { font-family: var(--mono); font-size: 12px; color: var(--wood); letter-spacing: .15em; }
+.svc h3 { display: flex; gap: 12px; align-items: baseline; }
+.svc p { font-size: 15px; color: var(--muted); }
+
+/* ---------- spaces ---------- */
+.spaces { background: var(--paper-2); }
+.space { display: grid; grid-template-columns: 300px 1fr; gap: clamp(24px, 4vw, 56px); padding-block: 40px; border-top: 1px solid var(--line); }
+.space:first-of-type { border-top: 0; }
+.space-text { display: grid; gap: 12px; align-content: start; min-width: 0; }
+.space-text .count { font-family: var(--mono); font-size: 12px; letter-spacing: .15em; color: var(--muted); }
+.mosaic { display: grid; gap: 12px; grid-auto-flow: dense; min-width: 0; }
+.mosaic.m2 { grid-template-columns: 1fr 1fr; }
+.mosaic.m3 { grid-template-columns: 1.6fr 1fr 1fr; }
+.mosaic.mp { grid-template-columns: 2fr 1fr; }
+.mosaic button { padding: 0; border: 0; background: none; cursor: zoom-in; display: block; overflow: hidden; }
+.mosaic img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+.mosaic button:hover img { transform: scale(1.03); }
+.r-wide { aspect-ratio: 16 / 10; }
+.r-tall { aspect-ratio: 9 / 14; }
+.mosaic.m3 .r-tall { aspect-ratio: auto; }
+
+/* ---------- a day in the forest ---------- */
+.day-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 44px; }
+.day figure { margin: 0; display: grid; gap: 12px; }
+.day .frame { aspect-ratio: 3 / 4; overflow: hidden; background: var(--paper-2); }
+.day .frame img, .day .frame video { width: 100%; height: 100%; object-fit: cover; }
+.day time { font-family: var(--mono); font-size: 22px; letter-spacing: .06em; font-variant-numeric: tabular-nums; color: var(--wood); }
+.day figcaption { display: grid; gap: 4px; }
+.day figcaption span { font-size: 15px; color: var(--muted); }
+
+/* ---------- moments ---------- */
+.band { position: relative; }
+.band img { width: 100%; height: clamp(320px, 52vw, 620px); object-fit: cover; }
+.band .cap {
+  position: absolute; left: 0; right: 0; bottom: 0; color: #F1F2EC;
+  background: linear-gradient(180deg, rgba(8,12,10,0), rgba(8,12,10,.72));
+  padding-block: 80px 34px;
+}
+.moments-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; margin-top: 14px; }
+.moments-row img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+
+/* ---------- visit / contact ---------- */
+.visit { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 80px); }
+.info { display: grid; gap: 0; margin: 28px 0 0; }
+.info > div { display: grid; grid-template-columns: 96px 1fr; gap: 16px; padding-block: 16px; border-top: 1px solid var(--line); }
+.info dt { font-family: var(--mono); font-size: 12px; letter-spacing: .18em; color: var(--muted); padding-top: 4px; }
+.info dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.todo { background: var(--todo-bg); outline: 1px dashed var(--wood); padding: 1px 8px; color: var(--ink); }
+.visit-fig img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.visit-fig figcaption { font-size: 13px; color: var(--muted); margin-top: 10px; }
+.ask { margin-top: 28px; padding: 22px 24px; background: var(--paper-2); }
+.ask ul { margin: 10px 0 0; padding-left: 1.2em; }
+.amount { font-family: var(--display); font-size: 24px; letter-spacing: .04em; font-variant-numeric: tabular-nums; }
+.amount small { font-family: var(--body); font-size: 14px; color: var(--muted); letter-spacing: .04em; margin-left: 6px; }
+.steps { list-style: none; counter-reset: step; padding: 0; margin: 28px 0 0; }
+.steps li { counter-increment: step; display: grid; grid-template-columns: 44px 1fr; gap: 12px; padding-block: 16px; border-top: 1px solid var(--line); }
+.steps li::before { content: counter(step, decimal-leading-zero); font-family: var(--mono); font-size: 13px; color: var(--wood); padding-top: 4px; }
+.steps strong { display: block; font-weight: 500; }
+.steps span { color: var(--muted); font-size: 15px; }
+
+footer { border-top: 1px solid var(--line); padding-block: 36px 48px; font-size: 13px; color: var(--muted); }
+footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+footer .brand { color: var(--ink); }
+
+/* ---------- lightbox ---------- */
+dialog.lb { border: 0; padding: 0; background: transparent; max-width: 94vw; max-height: 92vh; }
+dialog.lb::backdrop { background: rgba(6, 9, 7, .88); }
+dialog.lb img { max-width: 94vw; max-height: 86vh; object-fit: contain; }
+dialog.lb .lb-bar { display: flex; justify-content: space-between; align-items: center; gap: 16px; color: #E3E6DE; font-size: 14px; padding-top: 10px; letter-spacing: .1em; }
+dialog.lb button { background: none; border: 1px solid rgba(227,230,222,.5); color: #E3E6DE; padding: 6px 14px; cursor: pointer; font: inherit; }
+
+/* ---------- responsive ---------- */
+@media (max-width: 960px) {
+  .svc-grid, .day-grid { grid-template-columns: 1fr 1fr; }
+  .space { grid-template-columns: 1fr; }
+}
+@media (max-width: 720px) {
+  .about, .visit { grid-template-columns: 1fr; }
+  .topnav ul { gap: 14px; font-size: 13px; }
+  .hero-body { flex-direction: column-reverse; align-items: flex-start; }
+  .hero-title { writing-mode: horizontal-tb; letter-spacing: .2em; font-size: clamp(52px, 16vw, 80px); }
+  .mosaic.m3 { grid-template-columns: 1fr 1fr; }
+  .mosaic.m3 > :first-child { grid-column: 1 / -1; }
+  .moments-row { grid-template-columns: 1fr 1fr; }
+  .moments-row > :last-child { grid-column: 1 / -1; }
+  .facts { grid-template-columns: repeat(3, auto); gap: 8px 22px; }
+}
+@media (max-width: 480px) {
+  .svc-grid { grid-template-columns: 1fr; }
+  .svc img { aspect-ratio: 4 / 3; }
+  .day-grid { gap: 10px; }
+  .info > div { grid-template-columns: 72px 1fr; }
+}
+</style>
+
+<header class="hero" id="top">
+  <img src="img/hero.jpg" alt="山隱會所客廳，整排落地窗外是森林" fetchpriority="high">
+  <div class="wrap hero-inner">
+    <nav class="topnav" aria-label="主要選單">
+      <a class="brand" href="#top">山隱會所</a>
+      <ul>
+        <li><a href="#about">關於</a></li>
+        <li><a href="#services">服務</a></li>
+        <li><a href="#spaces">空間</a></li>
+        <li><a href="#pricing">價格</a></li>
+        <li><a href="#contact">預約</a></li>
+      </ul>
+    </nav>
+    <div class="hero-body">
+      <div class="hero-copy">
+        <p class="lead">在森林裡，<br>招待重要的人。</p>
+        <p class="tags">私人會所 · 商務宴請 · 一次只接待一組</p>
+        <a class="btn" href="#contact">預約洽詢 →</a>
+      </div>
+      <h1 class="hero-title">山隱會所</h1>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="about">
+    <div class="wrap about">
+      <div class="about-text">
+        <p class="eyebrow">關於</p>
+        <h2>隱在山林裡的<br>一座大客廳</h2>
+        <p>山隱會所一次只接待一組客人。整面落地窗外就是森林，整棟屋子都是你們的，談事情不用顧慮隔壁桌，也不會有別的客人走過。</p>
+        <p class="muted">最適合商務宴請：在長桌吃一頓私廚料理，飯後移到露台喝茶喝酒，聊到深夜也沒關係。想住下來，也有兩間套房。</p>
+        <dl class="facts">
+          <div><dt>每次接待</dt><dd>1 組</dd></div>
+          <div><dt>最多</dt><dd>6 位</dd></div>
+          <div><dt>套房</dt><dd>2 間</dd></div>
+        </dl>
+      </div>
+      <div class="about-figs">
+        <img class="tall" src="img/stairs-fog.jpg" alt="懸空樓梯外的晨霧與山林" loading="lazy">
+        <img class="wide" src="img/house-trees.jpg" alt="從樹林間看山隱會所的外觀" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <div class="slats" aria-hidden="true"></div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="services-head">
+        <div>
+          <p class="eyebrow">服務</p>
+          <h2>一場宴請，<br>從餐桌到隔天早晨</h2>
+        </div>
+        <p class="muted">吃一頓飯就走，或聊到深夜乾脆住下來，都可以。</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc">
+          <img src="img/chef.jpg" alt="廚師在屋內現場料理" loading="lazy">
+          <h3><span class="num">01</span>私廚餐敘</h3>
+          <p>廚師到現場料理，菜一道一道從吧台端上長桌。宴請客戶、招待合作夥伴都體面。</p>
+          <p class="price">每位 NT$2,000</p>
+        </article>
+        <article class="svc">
+          <img src="img/night-candle.jpg" alt="夜裡桌上的燭光與酒杯" loading="lazy">
+          <h3><span class="num">02</span>品茶小酌</h3>
+          <p>白天在露台喝茶看山，晚上點起燭光喝一杯。正事談完，關係在這時候才真的拉近。</p>
+          <p class="price">依需求報價</p>
+        </article>
+        <article class="svc">
+          <img src="img/suite-view.jpg" alt="套房床鋪正對窗外森林" loading="lazy">
+          <h3><span class="num">03</span>整棟過夜</h3>
+          <p>兩間套房、三張雙人床，都有獨立衛浴。客人不用趕夜路下山，醒來第一眼就是窗外的樹。</p>
+          <p class="price">每晚 NT$35,000</p>
+        </article>
+        <article class="svc">
+          <img src="img/screen-dining.jpg" alt="餐廳的大型 LED 螢幕與長桌" loading="lazy">
+          <h3><span class="num">04</span>會議包場</h3>
+          <p>整棟包下來開會、談合作。客廳有大型 LED 螢幕，簡報、播影片都方便，沒有外人打擾。</p>
+          <p class="price">依需求報價</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="spaces" class="spaces">
+    <div class="wrap">
+      <p class="eyebrow">空間</p>
+      <h2>整棟都是你們的</h2>
+
+      <div class="space" style="margin-top:28px">
+        <div class="space-text">
+          <h3>客廳</h3>
+          <p class="count">整排落地窗</p>
+          <p class="muted">木條天花板、整排落地窗對著森林。大沙發可以坐一大群人，也能窩在角落看書。</p>
+        </div>
+        <div class="mosaic m2">
+          <button type="button" class="r-wide" data-cap="客廳"><img src="img/living-1.jpg" alt="客廳與落地窗外的森林" loading="lazy"></button>
+          <button type="button" class="r-wide" data-cap="客廳"><img src="img/living-2.jpg" alt="客廳沙發區" loading="lazy"></button>
+        </div>
+      </div>
+
+      <div class="space">
+        <div class="space-text">
+          <h3>餐廳與吧台</h3>
+          <p class="count">長桌・中島吧台</p>
+          <p class="muted">廚師在大理石吧台料理，大家在木頭長桌邊等菜、聊天，窗外都是綠。</p>
+        </div>
+        <div class="mosaic mp">
+          <button type="button" class="r-wide" data-cap="中島吧台"><img src="img/bar.jpg" alt="大理石中島吧台與高腳椅" loading="lazy"></button>
+          <button type="button" class="r-tall" data-cap="長桌餐廳"><img src="img/dining.jpg" alt="木頭長桌與餐椅" loading="lazy"></button>
+        </div>
+      </div>
+
+      <div class="space">
+        <div class="space-text">
+          <h3>套房</h3>
+          <p class="count">2 間・3 張雙人床</p>
+          <p class="muted">一間一張雙人床，一間兩張雙人床。窗簾拉開，床邊就是樹林。</p>
+        </div>
+        <div class="mosaic mp">
+          <button type="button" class="r-wide" data-cap="雙床套房"><img src="img/suite-twin.jpg" alt="雙床套房與窗外森林" loading="lazy"></button>
+          <button type="button" class="r-tall" data-cap="套房一角"><img src="img/suite-corner.jpg" alt="套房窗邊的單椅" loading="lazy"></button>
+        </div>
+      </div>
+
+      <div class="space">
+        <div class="space-text">
+          <h3>浴室</h3>
+          <p class="count">雙人浴缸・單人浴缸</p>
+          <p class="muted">三面都是玻璃。泡在浴缸裡，抬頭是樹，遠一點是山。</p>
+        </div>
+        <div class="mosaic m3">
+          <button type="button" class="r-wide" data-cap="浴缸與森林"><img src="img/bath-square.jpg" alt="方形浴缸面對森林" loading="lazy"></button>
+          <button type="button" class="r-tall" data-cap="玻璃浴室"><img src="img/bath-glass.jpg" alt="三面玻璃的浴室" loading="lazy"></button>
+          <button type="button" class="r-tall" data-cap="泡澡看山"><img src="img/bath-mountain.jpg" alt="浴缸架上的平板和茶杯，窗外是山" loading="lazy"></button>
+        </div>
+      </div>
+
+      <div class="space">
+        <div class="space-text">
+          <h3>露天平台</h3>
+          <p class="count">烤肉架・戶外沙發</p>
+          <p class="muted">架在樹林間的木平台。白天曬太陽喝茶，傍晚烤肉，晚上坐在沙發上看月亮。</p>
+        </div>
+        <div class="mosaic mp">
+          <button type="button" class="r-wide" data-cap="露天平台"><img src="img/deck-sofa.jpg" alt="露台上的戶外沙發" loading="lazy"></button>
+          <button type="button" class="r-tall" data-cap="樹下的沙發"><img src="img/deck-tree.jpg" alt="大樹旁的戶外沙發區" loading="lazy"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="day">
+    <div class="wrap">
+      <p class="eyebrow">一天</p>
+      <h2>森林裡的一天</h2>
+      <p class="muted" style="margin-top:14px">這些都在山隱會所拍的，時間是按下快門的那一刻。</p>
+      <div class="day-grid">
+        <figure class="day">
+          <div class="frame"><img src="img/house-mountain.jpg" alt="上午的山景與屋頂" loading="lazy"></div>
+          <figcaption><time>08:56</time><span>山的輪廓很清楚，屋頂上都是陽光。</span></figcaption>
+        </figure>
+        <figure class="day">
+          <div class="frame"><video id="barbet" src="img/barbet.mp4" poster="img/barbet-poster.jpg" muted loop playsinline autoplay preload="metadata" aria-label="窗外樹上的五色鳥"></video></div>
+          <figcaption><time>09:53</time><span>運氣好的話，窗外會有五色鳥來啄樹。</span></figcaption>
+        </figure>
+        <figure class="day">
+          <div class="frame"><img src="img/fog.jpg" alt="中午起霧的山林" loading="lazy"></div>
+          <figcaption><time>11:44</time><span>霧從山谷升上來，整片林子變得很安靜。</span></figcaption>
+        </figure>
+        <figure class="day">
+          <div class="frame"><img src="img/deck-moon.jpg" alt="月亮掛在露台樹梢上" loading="lazy"></div>
+          <figcaption><time>20:01</time><span>月亮爬到樹梢，露台的燈亮起來。</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="moments" style="padding-top:0">
+    <div class="band">
+      <img src="img/guests-dinner.jpg" alt="客人在露台上用餐聊天" loading="lazy">
+      <div class="cap"><div class="wrap">
+        <p class="eyebrow" style="color:#E2C29B">賓客</p>
+        <h2>在這裡發生過的事</h2>
+      </div></div>
+    </div>
+    <div class="wrap moments-row">
+      <img src="img/guests-deck.jpg" alt="午後在露台沙發聊天的客人" loading="lazy">
+      <img src="img/deck-lounge-night.jpg" alt="夜裡的露台沙發" loading="lazy">
+      <img src="img/deck-night.jpg" alt="月光下的露台與屋簷" loading="lazy">
+    </div>
+  </section>
+
+  <div class="slats" aria-hidden="true"></div>
+
+  <section id="visit">
+    <div class="wrap visit">
+      <div style="min-width:0">
+        <p class="eyebrow">交通</p>
+        <h2>地點與交通</h2>
+        <dl class="info">
+          <div><dt>地址</dt><dd><span class="todo">待補：預約確認後提供詳細地址，或寫到鄉鎮</span></dd></div>
+          <div><dt>開車</dt><dd><span class="todo">待補：從哪個交流道下、約幾分鐘</span></dd></div>
+          <div><dt>停車</dt><dd>屋前設有停車場<span class="todo" style="margin-left:8px">待補：可停幾台</span></dd></div>
+          <div><dt>接駁</dt><dd><span class="todo">待補：是否提供高鐵站／火車站接送</span></dd></div>
+        </dl>
+      </div>
+      <figure class="visit-fig" style="margin:0">
+        <img src="img/house-roof.jpg" alt="山隱會所位在山林之間" loading="lazy">
+        <figcaption>山隱會所的屋頂，藏在一整片樹林裡。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="pricing" style="padding-top:0">
+    <div class="wrap visit">
+      <div style="min-width:0">
+        <p class="eyebrow">價格</p>
+        <h2>費用參考</h2>
+        <dl class="info">
+          <div><dt>整棟過夜</dt><dd><span class="amount">NT$35,000<small>／晚，最多 6 位</small></span></dd></div>
+          <div><dt>私廚餐敘</dt><dd><span class="amount">NT$2,000<small>／位</small></span></dd></div>
+          <div><dt>其他</dt><dd>品茶小酌、會議包場依需求報價</dd></div>
+        </dl>
+      </div>
+      <div style="min-width:0">
+        <p class="eyebrow">流程</p>
+        <h2>怎麼預約</h2>
+        <ol class="steps">
+          <li><div><strong>傳訊息給我們</strong><span>告訴我們日期、人數、想安排的服務。</span></div></li>
+          <li><div><strong>確認檔期與報價</strong><span>我們一次只接一組，會先確認那天還空著，再回覆安排和費用。</span></div></li>
+          <li><div><strong>完成預約</strong><span>確認後就幫你保留整棟，當天在會所等你們。</span></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="padding-top:0">
+    <div class="wrap visit">
+      <div style="min-width:0">
+        <p class="eyebrow">預約</p>
+        <h2>預約洽詢</h2>
+        <p class="muted" style="margin-top:14px">山隱會所採預約制，一次只接待一組。歡迎先傳訊息，我們會依你的需求回覆安排與報價。</p>
+        <dl class="info">
+          <div><dt>LINE</dt><dd><span class="todo">待補：LINE 官方帳號 ID 或 QR Code</span></dd></div>
+          <div><dt>電話</dt><dd><span class="todo">待補</span></dd></div>
+          <div><dt>Email</dt><dd><span class="todo">待補</span></dd></div>
+        </dl>
+      </div>
+      <div class="ask">
+        <h3>洽詢時，先告訴我們</h3>
+        <ul>
+          <li>日期，以及大概幾點到、幾點離開</li>
+          <li>人數</li>
+          <li>想安排的服務：私廚餐敘、品茶小酌、整棟過夜、會議包場</li>
+          <li>這次宴請的對象，例如客戶、合作夥伴、公司主管</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span><span class="brand">山隱會所</span>　私人會所</span>
+    <span>© 2026 山隱會所</span>
+  </div>
+</footer>
+
+<dialog class="lb" id="lb" aria-label="放大照片">
+  <img id="lb-img" alt="">
+  <div class="lb-bar"><span id="lb-cap"></span><button type="button" id="lb-close">關閉</button></div>
+</dialog>
+
+<script>
+(function () {
+  var lb = document.getElementById('lb');
+  var lbImg = document.getElementById('lb-img');
+  var lbCap = document.getElementById('lb-cap');
+  document.querySelectorAll('.mosaic button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var img = b.querySelector('img');
+      lbImg.src = img.src; lbImg.alt = img.alt;
+      lbCap.textContent = b.dataset.cap || '';
+      if (lb.showModal) lb.showModal();
+    });
+  });
+  document.getElementById('lb-close').addEventListener('click', function () { lb.close(); });
+  lb.addEventListener('click', function (e) { if (e.target === lb) lb.close(); });
+
+  var v = document.getElementById('barbet');
+  if (v && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); v.controls = true; }
+})();
+</script>
+</html>

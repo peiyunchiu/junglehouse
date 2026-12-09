@@ -157,7 +157,16 @@ h2 { font-size: clamp(26px, 3.6vw, 38px); letter-spacing: .24em; line-height: 1.
 .space-cap p { font-family: var(--display); color: var(--muted); font-size: 15px; letter-spacing: .16em; line-height: 2.2; margin-top: 10px; }
 .space-cap p span { display: block; }
 
-/* ---------- suite cards ---------- */
+/* ---------- suite blocks ---------- */
+.suite-block { margin-top: 110px; }
+.suite-block:first-of-type { margin-top: 80px; }
+.suite-head .en { font-size: 11px; letter-spacing: .5em; color: var(--gold); }
+.suite-head h3 { font-size: clamp(30px, 4vw, 40px); letter-spacing: .5em; margin: 14px -.5em 0 0; }
+.suite-head .specs { justify-content: center; margin-top: 22px; }
+.suite-head .verse { margin-top: 22px; }
+.suite-block .space:first-of-type { margin-top: 48px; }
+.suite-block .space { margin-top: 64px; }
+/* ---------- suite cards (unused) ---------- */
 .suites { display: grid; gap: 28px; margin-top: 72px; }
 .suite { display: grid; grid-template-columns: 1.25fr 1fr; background: var(--night-2); border: 1px solid var(--line); min-width: 0; }
 .suite img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
@@ -251,8 +260,8 @@ dialog.lb button { background: none; border: 1px solid rgba(228,231,223,.5); col
       <ul>
         <li><a href="#about">山隱</a></li>
         <li><a href="#services">招待</a></li>
-        <li><a href="#spaces">空間</a></li>
         <li><a href="#suites">套房</a></li>
+        <li><a href="#spaces">公共空間</a></li>
         <li><a href="#overview">總覽</a></li>
       </ul>
     </nav>
@@ -334,10 +343,95 @@ dialog.lb button { background: none; border: 1px solid rgba(228,231,223,.5); col
     </div>
   </section>
 
+  <section id="suites">
+    <div class="wrap narrow center">
+      <p class="label">套房</p>
+      <h2>兩間套房<br>各自醒在森林裡</h2>
+      <p class="verse">
+        <span>每間都有自己的衛浴，</span>
+        <span>窗簾一拉開，床邊就是樹林。</span>
+      </p>
+    </div>
+    <div class="suite-block">
+      <div class="wrap narrow center suite-head">
+        <span class="en">SUITE I</span>
+        <h3>山嵐</h3>
+        <div class="specs"><div><b>1–2 位</b></div><div>雙人床 <b>1</b> 張</div><div>獨立衛浴</div></div>
+        <p class="verse"><span>早上的霧會先來敲窗。</span><span>適合留給今晚的主客。</span></p>
+      </div>
+    <div class="wrap space">
+      <div class="car">
+        <div class="car-track">
+          <img src="img/suite-armchair-bed.jpg" alt="山嵐套房的床、單椅與紗簾" loading="lazy">
+          <img src="img/suite-one.jpg" alt="窗邊的單椅、檯燈與木頭櫃" loading="lazy">
+          <img src="img/shanlan-room-c.jpg" alt="從床邊看向格柵後的衛浴" loading="lazy">
+          <img src="img/shanlan-room-d.jpg" alt="木格柵隔開臥室與衛浴" loading="lazy">
+        </div>
+      </div>
+      <div class="space-cap">
+        <h3>臥室</h3>
+        <p><span>雙人床對著整面紗簾，</span><span>角落留一張單椅、一盞燈。</span></p>
+      </div>
+    </div>
+    <div class="wrap space">
+      <div class="car">
+        <div class="car-track">
+          <img src="img/bath-a.jpg" alt="玻璃衛浴，浴缸對著窗外樹林" loading="lazy">
+          <img src="img/shanlan-bath-b.jpg" alt="玻璃淋浴間與黑色大理石洗手台" loading="lazy">
+          <img src="img/shanlan-bath-c.jpg" alt="百葉窗邊的浴缸" loading="lazy">
+          <img src="img/bath-d.jpg" alt="浴缸靠著窗，旁邊就是樹" loading="lazy" style="object-position:center 75%">
+          <img src="img/shanlan-bath-d.jpg" alt="浴缸邊的木頭浴缸架，窗外是大片綠葉" loading="lazy">
+        </div>
+      </div>
+      <div class="space-cap">
+        <h3>衛浴</h3>
+        <p><span>玻璃淋浴間、黑色大理石洗手台，</span><span>浴缸靠著窗，泡澡時樹就在身邊。</span></p>
+      </div>
+    </div>
+    </div>
+
+    <div class="suite-block">
+      <div class="wrap narrow center suite-head">
+        <span class="en">SUITE II</span>
+        <h3>聽雨</h3>
+        <div class="specs"><div><b>1–4 位</b></div><div>雙人床 <b>2</b> 張</div><div>獨立衛浴</div></div>
+        <p class="verse"><span>兩張大床並排對著窗，</span><span>下雨的夜裡，整片林子都在說話。</span></p>
+      </div>
+    <div class="wrap space">
+      <div class="car">
+        <div class="car-track">
+          <img src="img/suite-two.jpg" alt="兩張雙人床並排對著森林" loading="lazy">
+          <img src="img/tingyu-room-b.jpg" alt="從臥室穿過木格柵看向衛浴" loading="lazy">
+        </div>
+      </div>
+      <div class="space-cap">
+        <h3>臥室</h3>
+        <p><span>兩張雙人床並排，</span><span>床頭整排窗都是森林。</span></p>
+      </div>
+    </div>
+    <div class="wrap space">
+      <div class="car">
+        <div class="car-track">
+          <img src="img/bath-b.jpg" alt="方形浴缸面對山坡" loading="lazy">
+          <img src="img/bath-c.jpg" alt="浴缸、洗手台與整面玻璃" loading="lazy">
+        </div>
+      </div>
+      <div class="space-cap">
+        <h3>衛浴</h3>
+        <p><span>方形浴缸貼著山坡，</span><span>三面玻璃，一抬頭全是綠。</span></p>
+      </div>
+    </div>
+    </div>
+  </section>
+
   <section id="spaces" class="glow">
     <div class="wrap narrow center">
-      <p class="label">空間</p>
-      <h2>整棟<br>都是你們的</h2>
+      <p class="label">公共空間</p>
+      <h2>客廳與廚房<br>連成一片</h2>
+      <p class="verse">
+        <span>整排落地窗對著森林，</span>
+        <span>這一層都是你們的。</span>
+      </p>
     </div>
 
     <div class="wrap space">
@@ -345,12 +439,13 @@ dialog.lb button { background: none; border: 1px solid rgba(228,231,223,.5); col
         <div class="car-track">
           <img src="img/living-a.jpg" alt="客廳沙發與整排落地窗外的森林" loading="lazy">
           <img src="img/living-b.jpg" alt="紗簾邊的 L 型大沙發" loading="lazy">
+          <img src="img/living-d.jpg" alt="面向露台的 U 型沙發" loading="lazy">
           <img src="img/living-c.jpg" alt="從客廳望向餐廳與吧台" loading="lazy">
         </div>
       </div>
       <div class="space-cap">
         <h3>客廳</h3>
-        <p><span>木條天花板下，整排落地窗對著森林。</span><span>大沙發坐得下所有人。</span></p>
+        <p><span>大沙發坐得下所有人，</span><span>紗簾一拉，光就變得很軟。</span></p>
       </div>
     </div>
 
@@ -359,26 +454,13 @@ dialog.lb button { background: none; border: 1px solid rgba(228,231,223,.5); col
         <div class="car-track">
           <img src="img/dining-a.jpg" alt="長桌與大理石中島，窗外是森林" loading="lazy">
           <img src="img/dining-b.jpg" alt="長桌一路接到大理石中島吧台" loading="lazy">
+          <img src="img/dining-c.jpg" alt="窗邊的木頭餐桌" loading="lazy">
+          <img src="img/dining-d.jpg" alt="落地窗前的餐桌一角" loading="lazy">
         </div>
       </div>
       <div class="space-cap">
-        <h3>餐廳與吧台</h3>
-        <p><span>廚師在大理石吧台備菜，</span><span>長桌邊的人，抬頭就是一窗的綠。</span></p>
-      </div>
-    </div>
-
-    <div class="wrap space">
-      <div class="car">
-        <div class="car-track">
-          <img src="img/bath-a.jpg" alt="玻璃浴室與窗外樹林" loading="lazy">
-          <img src="img/bath-b.jpg" alt="方形浴缸面對山坡" loading="lazy">
-          <img src="img/bath-c.jpg" alt="浴缸、洗手台與整面玻璃" loading="lazy">
-          <img src="img/bath-d.jpg" alt="百葉窗邊的浴缸與木頭浴缸架" loading="lazy">
-        </div>
-      </div>
-      <div class="space-cap">
-        <h3>浴室</h3>
-        <p><span>三面都是玻璃。</span><span>泡在浴缸裡，抬頭是樹，再遠一點是山。</span></p>
+        <h3>廚房與餐廳</h3>
+        <p><span>大理石中島配一張長桌，</span><span>廚師在這頭料理，客人在那頭等菜聊天。</span></p>
       </div>
     </div>
 
@@ -393,45 +475,6 @@ dialog.lb button { background: none; border: 1px solid rgba(228,231,223,.5); col
         <h3>露天平台</h3>
         <p><span>架在樹林間的木平台。</span><span>午後喝茶，傍晚烤肉，夜裡看月亮。</span></p>
       </div>
-    </div>
-  </section>
-
-  <section id="suites">
-    <div class="wrap narrow center">
-      <p class="label">套房</p>
-      <h2>兩間套房<br>各自醒在森林裡</h2>
-      <p class="verse">
-        <span>兩間都有獨立衛浴，</span>
-        <span>窗簾一拉開，床邊就是樹林。</span>
-      </p>
-    </div>
-    <div class="wrap suites">
-      <article class="suite">
-        <img src="img/suite-one.jpg" alt="套房窗邊的單椅與檯燈" loading="lazy">
-        <div class="suite-body">
-          <span class="en">SUITE I</span>
-          <h3>山嵐</h3>
-          <dl class="specs">
-            <div><b>1–2 位</b></div>
-            <div>雙人床 <b>1</b> 張</div>
-            <div>獨立衛浴</div>
-          </dl>
-          <p>早上的霧會先來敲窗。<br>適合留給今晚的主客。</p>
-        </div>
-      </article>
-      <article class="suite">
-        <img src="img/suite-two.jpg" alt="兩張雙人床並排對著森林" loading="lazy">
-        <div class="suite-body">
-          <span class="en">SUITE II</span>
-          <h3>聽雨</h3>
-          <dl class="specs">
-            <div><b>1–4 位</b></div>
-            <div>雙人床 <b>2</b> 張</div>
-            <div>獨立衛浴</div>
-          </dl>
-          <p>兩張大床並排對著窗。<br>下雨的夜裡，整片林子都在說話。</p>
-        </div>
-      </article>
     </div>
   </section>
 

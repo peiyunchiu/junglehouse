@@ -237,7 +237,7 @@ dialog.lb button { background: none; border: 1px solid rgba(228,231,223,.5); col
   .suite img { min-height: 0; aspect-ratio: 4 / 3; }
   .steps { grid-template-columns: 1fr; }
   .moments-row { grid-template-columns: 1fr 1fr; }
-  .moments-row > :last-child { grid-column: 1 / -1; }
+  .moments-row > :nth-child(3) { grid-column: 1 / -1; }
   .table > div { grid-template-columns: 96px 1fr; gap: 12px; }
   .hero h1 { letter-spacing: .36em; margin-right: -.36em; }
   .hero .lead { letter-spacing: .2em; }
@@ -468,7 +468,7 @@ dialog.lb button { background: none; border: 1px solid rgba(228,231,223,.5); col
       <div class="car">
         <div class="car-track">
           <img src="img/deck-day.jpg" alt="白天樹蔭下的露台沙發" loading="lazy">
-          <img src="img/deck-evening.jpg" alt="入夜後亮燈的露台沙發" loading="lazy">
+          <img src="img/deck-night-lantern.jpg" alt="夜裡露台上點著一盞燭燈" loading="lazy" style="object-position:center 70%">
         </div>
       </div>
       <div class="space-cap">
@@ -506,14 +506,13 @@ dialog.lb button { background: none; border: 1px solid rgba(228,231,223,.5); col
 
   <section id="moments">
     <div class="wrap narrow center">
-      <p class="label">賓客</p>
-      <h2>在這裡發生過的事</h2>
+      <p class="label">片刻</p>
+      <h2>山裡的片刻</h2>
     </div>
     <div class="wrap band">
-      <img src="img/guests-dinner.jpg" alt="客人在露台上用餐聊天" loading="lazy">
+      <img src="img/deck-evening.jpg" alt="入夜後亮燈的露台沙發" loading="lazy">
     </div>
-    <div class="wrap moments-row">
-      <img src="img/guests-deck.jpg" alt="午後在露台沙發聊天的客人" loading="lazy">
+    <div class="wrap moments-row" style="grid-template-columns:1fr 1fr">
       <img src="img/stairs-fog.jpg" alt="懸空樓梯外的晨霧與山林" loading="lazy">
       <img src="img/night-moon.jpg" alt="屋簷外的月亮" loading="lazy">
     </div>

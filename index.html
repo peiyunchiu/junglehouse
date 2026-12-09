@@ -187,10 +187,28 @@ h2 { font-size: clamp(26px, 3.6vw, 38px); letter-spacing: .24em; line-height: 1.
 .day figcaption span { font-size: 13px; color: var(--muted); letter-spacing: .1em; line-height: 1.9; }
 
 /* ---------- moments ---------- */
-.band { position: relative; margin-top: 72px; }
-.band img { width: 100%; height: clamp(320px, 56vw, 640px); object-fit: cover; }
-.moments-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; margin-top: 16px; }
-.moments-row img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.mo { margin: 0; }
+.mo img { display: block; width: 100%; object-fit: cover; }
+.mo figcaption { display: flex; align-items: baseline; gap: 18px; margin-top: 18px; }
+.mo-time { font-size: 12px; letter-spacing: .5em; color: var(--gold); white-space: nowrap; }
+.mo-time::after { content: ""; display: inline-block; width: 28px; height: 1px; background: var(--gold); opacity: .5; vertical-align: middle; margin-left: 14px; }
+.mo-line { font-family: var(--display); font-size: 15px; letter-spacing: .18em; color: var(--muted); line-height: 1.9; }
+.mo-wide { margin-top: 80px; }
+.mo-wide img { height: clamp(360px, 62vw, 760px); object-position: center 62%; }
+.mo-wide figcaption { width: min(1080px, calc(100% - 48px)); margin-inline: auto; }
+.mo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 5vw, 72px); margin-top: clamp(80px, 10vw, 140px); align-items: start; }
+.mo-pair img { aspect-ratio: 3 / 4; }
+.mo-drop { margin-top: clamp(80px, 14vw, 200px); }
+.mo-last { margin: clamp(80px, 10vw, 140px) auto 0; }
+.mo-last img { aspect-ratio: 16 / 9; }
+@media (max-width: 640px) {
+  .mo-pair { grid-template-columns: 1fr; gap: 56px; }
+  .mo-drop { margin-top: 0; }
+  .mo-pair img { aspect-ratio: 4 / 5; }
+  .mo-wide img { height: 70vw; }
+  .mo figcaption { flex-direction: column; gap: 6px; }
+  .mo-time::after { display: none; }
+}
 
 /* ---------- overview table ---------- */
 .table { margin: 64px auto 0; max-width: 760px; border-top: 1px solid var(--line); }
@@ -236,8 +254,6 @@ dialog.lb button { background: none; border: 1px solid rgba(228,231,223,.5); col
   .suite { grid-template-columns: 1fr; }
   .suite img { min-height: 0; aspect-ratio: 4 / 3; }
   .steps { grid-template-columns: 1fr; }
-  .moments-row { grid-template-columns: 1fr 1fr; }
-  .moments-row > :nth-child(3) { grid-column: 1 / -1; }
   .table > div { grid-template-columns: 96px 1fr; gap: 12px; }
   .hero h1 { letter-spacing: .36em; margin-right: -.36em; }
   .hero .lead { letter-spacing: .2em; }
@@ -520,14 +536,32 @@ dialog.lb button { background: none; border: 1px solid rgba(228,231,223,.5); col
     <div class="wrap narrow center">
       <p class="label">片刻</p>
       <h2>山裡的片刻</h2>
+      <p class="verse">
+        <span>不必排行程，</span>
+        <span>山會替你們安排。</span>
+      </p>
     </div>
-    <div class="wrap band">
+
+    <figure class="mo mo-wide">
+      <img src="img/valley.jpg" alt="房子藏在山谷裡，後方是茶園與藍天" loading="lazy">
+      <figcaption><span class="mo-time">午後</span><span class="mo-line">房子藏進山谷，抬頭只剩茶園和天空</span></figcaption>
+    </figure>
+
+    <div class="wrap mo-pair">
+      <figure class="mo">
+        <img src="img/stairs-fog.jpg" alt="懸空樓梯外的晨霧與山林" loading="lazy">
+        <figcaption><span class="mo-time">清晨</span><span class="mo-line">霧從懸空的樓梯底下漫上來</span></figcaption>
+      </figure>
+      <figure class="mo mo-drop">
+        <img src="img/night-moon.jpg" alt="屋簷外的月亮" loading="lazy">
+        <figcaption><span class="mo-time">深夜</span><span class="mo-line">屋簷外，月亮剛好走到正中間</span></figcaption>
+      </figure>
+    </div>
+
+    <figure class="wrap mo mo-last">
       <img src="img/deck-evening.jpg" alt="入夜後亮燈的露台沙發" loading="lazy">
-    </div>
-    <div class="wrap moments-row" style="grid-template-columns:1fr 1fr">
-      <img src="img/stairs-fog.jpg" alt="懸空樓梯外的晨霧與山林" loading="lazy">
-      <img src="img/night-moon.jpg" alt="屋簷外的月亮" loading="lazy">
-    </div>
+      <figcaption><span class="mo-time">入夜</span><span class="mo-line">露台的燈亮起來，話還沒說完</span></figcaption>
+    </figure>
   </section>
 
   <section id="overview" class="glow">

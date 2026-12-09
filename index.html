@@ -196,14 +196,12 @@ h2 { font-size: clamp(26px, 3.6vw, 38px); letter-spacing: .24em; line-height: 1.
 .mo-wide { margin-top: 80px; }
 .mo-wide img { height: clamp(360px, 62vw, 760px); object-position: center 62%; }
 .mo-wide figcaption { width: min(1080px, calc(100% - 48px)); margin-inline: auto; }
-.mo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 5vw, 72px); margin-top: clamp(80px, 10vw, 140px); align-items: start; }
+.mo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(16px, 2.4vw, 32px); width: min(880px, calc(100% - 48px)); margin: clamp(80px, 10vw, 140px) auto 0; align-items: start; }
 .mo-pair img { aspect-ratio: 3 / 4; }
-.mo-drop { margin-top: clamp(80px, 14vw, 200px); }
 .mo-last { margin: clamp(80px, 10vw, 140px) auto 0; }
 .mo-last img { aspect-ratio: 16 / 9; }
 @media (max-width: 640px) {
   .mo-pair { grid-template-columns: 1fr; gap: 56px; }
-  .mo-drop { margin-top: 0; }
   .mo-pair img { aspect-ratio: 4 / 5; }
   .mo-wide img { height: 70vw; }
   .mo figcaption { flex-direction: column; gap: 6px; }
@@ -553,7 +551,7 @@ dialog.lb button { background: none; border: 1px solid rgba(228,231,223,.5); col
         <img src="img/stairs-fog.jpg" alt="懸空樓梯外的晨霧與山林" loading="lazy">
         <figcaption><span class="mo-time">清晨</span><span class="mo-line">霧氣自懸空階梯下緩緩漫起</span></figcaption>
       </figure>
-      <figure class="mo mo-drop">
+      <figure class="mo">
         <img src="img/night-moon.jpg" alt="屋簷外的月亮" loading="lazy">
         <figcaption><span class="mo-time">深夜</span><span class="mo-line">簷角之外，月色清朗</span></figcaption>
       </figure>

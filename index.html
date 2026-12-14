@@ -215,6 +215,7 @@ h2 { font-size: clamp(26px, 3.6vw, 38px); letter-spacing: .24em; line-height: 1.
 .table dd { margin: 0; min-width: 0; overflow-wrap: anywhere; letter-spacing: .1em; }
 .amount { font-family: var(--display); font-size: 22px; letter-spacing: .06em; font-variant-numeric: tabular-nums; }
 .amount small { font-family: var(--body); font-size: 13px; color: var(--muted); margin-left: 8px; letter-spacing: .1em; }
+.days { display: block; margin-top: 4px; font-size: 13px; color: var(--muted); letter-spacing: .1em; }
 .todo { background: var(--todo-bg); outline: 1px dashed var(--gold); padding: 1px 8px; color: var(--ink); font-size: 14px; }
 
 .steps { list-style: none; counter-reset: s; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin: 64px auto 0; padding: 0; max-width: 960px; }
@@ -585,8 +586,8 @@ dialog.lb button { background: none; border: 1px solid rgba(228,231,223,.5); col
       <div><dt>接待方式</dt><dd>預約制，一次只接待一組</dd></div>
       <div><dt>人數</dt><dd>最多 6 位</dd></div>
       <div><dt>套房</dt><dd>2 間，雙人床共 3 張，各有獨立衛浴</dd></div>
-      <div><dt>整棟過夜・平日</dt><dd><span class="amount">NT$16,800<small>／晚（週日至週四）</small></span></dd></div>
-      <div><dt>整棟過夜・假日</dt><dd><span class="amount">NT$22,800<small>／晚（週五、週六、連假）</small></span></dd></div>
+      <div><dt>平日過夜</dt><dd><span class="amount">NT$16,800<small>／晚</small></span><span class="days">週日至週四</span></dd></div>
+      <div><dt>假日過夜</dt><dd><span class="amount">NT$22,800<small>／晚</small></span><span class="days">週五、週六、連假</span></dd></div>
       <div><dt>用餐</dt><dd>含早餐；其他餐點可自備或叫外送，廚房開放使用</dd></div>
     </dl>
   </section>
